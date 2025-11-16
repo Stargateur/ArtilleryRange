@@ -1,6 +1,6 @@
 {
   "name": "ArtilleryRange",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": "Artillery Range",
   "author": "Stargateur",
   "description": "Change and allow to customize artillery Range, default is now 512.",
